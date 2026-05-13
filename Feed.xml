@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Hype 2026: Cultura Streetwear y Drops</title>
+  <description>Tu radar de noticias sobre moda urbana, tendencias streetwear, zapatillas y los últimos drops semanales.</description>
+  <link>https://github.com/tu-usuario/tu-repositorio</link>
+  <language>es-ES</language>
+  <pubDate>Tue, 28 Apr 2026 09:00:00 GMT</pubDate>
+
+  <item>
+    <title>ScrapWorld 2026: El gran evento de moda urbana en Madrid</title>
+    <description>Este fin de semana IFEMA acoge ScrapWorld. Las mejores marcas de streetwear, música en directo y cultura sneaker se dan cita en un evento imprescindible.</description>
+    <link>https://www.ifema.es/scrapworld</link>
+    <pubDate>Sun, 26 Apr 2026 10:00:00 GMT</pubDate>
+  </item>
+
+  <item>
+    <title>Tendencias Primavera-Verano: El dominio del 'Techwear'</title>
+    <description>La ropa técnica gana terreno. Materiales impermeables, múltiples bolsillos y siluetas futuristas de marcas como Arc'teryx o Stone Island marcan la calle este 2026.</description>
+    <link>https://www.globalsources.com/knowledge/2024-fashion-trends-streetwear/</link>
+    <pubDate>Fri, 24 Apr 2026 12:30:00 GMT</pubDate>
+    <author>editor@hype2026.es (Tu Nombre y Apellido)</author>
+    <category>Tendencias</category>
+  </item>
+
+  <item>
+    <title>Weekly Drops: Lo nuevo de Supreme y Carhartt WIP</title>
+    <description>Repasamos los lanzamientos más calientes de la semana. Las colaboraciones exclusivas que van a hacer 'sold out' en cuestión de segundos.</description>
+    <link>https://hypebeast.com/tags/weekly-drops</link>
+    <pubDate>Wed, 22 Apr 2026 09:15:00 GMT</pubDate>
+    <category>Lanzamientos</category>
+    <enclosure url="https://ejemplo.com/imagenes/supreme-drop.jpg" length="250000" type="image/jpeg" />
+  </item>
+
+  <item>
+    <title>Sneaker News: Nike x WNBA "30th Anniversary"</title>
+    <description>Nike celebra el 30 aniversario de la liga femenina con un drop de zapatillas espectacular, incluyendo las nuevas Dunk Low con colores 'Action Red'.</description>
+    <link>https://www.nicekicks.com/sneaker-release-dates/</link>
+    <pubDate>Mon, 20 Apr 2026 16:45:00 GMT</pubDate>
+    <category>Sneakers</category>
+    <guid>https://www.nicekicks.com/sneaker-release-dates/#wnba-dunk-low</guid>
+  </item>
+
+  <item>
+    <title>Camisetas Oversize y 'Back Prints': El uniforme del verano</title>
+    <description>Las camisetas con cortes anchos y diseños llamativos en la espalda se consolidan como la pieza clave para armar outfits urbanos este año.</description>
+    <link>https://bluorng.com/blogs/news/top-summer-2026-streetwear-trends-for-men</link>
+    <pubDate>Sat, 18 Apr 2026 08:20:00 GMT</pubDate>
+    <category>Moda</category>
+  </item>
+
+</channel>
+</rss>
